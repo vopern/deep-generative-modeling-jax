@@ -22,4 +22,5 @@ Algorithms are implemented using [Jax](https://docs.jax.dev/en/latest/notebooks/
 - **Score matching Models**
 - **Masked diffusion (discrete sequences)**
 - **Flow Matching**
+- **Autoregressive Models (Diversity collapse in Post Training)**
 - to be continued..
